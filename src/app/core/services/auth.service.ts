@@ -12,7 +12,7 @@ const USER_ID_KEY = 'charge_user_id';
 
 @Injectable({ providedIn: 'root' })
 export class AuthService {
-  private readonly baseUrl = `${environment.apiUrl}/auth`;
+  private readonly baseUrl = `${environment.apiUrl}/api/auth`;
 
   private readonly tokenSignal = signal<string | null>(localStorage.getItem(TOKEN_KEY));
   private readonly roleSignal = signal<Role | null>(localStorage.getItem(ROLE_KEY) as Role | null);
