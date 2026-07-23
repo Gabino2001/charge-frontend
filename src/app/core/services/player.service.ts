@@ -6,7 +6,7 @@ import { CreatePlayerRequest, Player } from '../models/player.model';
 
 @Injectable({ providedIn: 'root' })
 export class PlayerService {
-  private readonly baseUrl = `${environment.apiUrl}/players`;
+  private readonly baseUrl = `${environment.apiUrl}/api/players`;
 
   constructor(private http: HttpClient) {}
 
