@@ -6,7 +6,7 @@ import { CreateInjuryRequest, Injury, UpdateInjuryRequest } from '../models/inju
 
 @Injectable({ providedIn: 'root' })
 export class InjuryService {
-  private readonly baseUrl = `${environment.apiUrl}`;
+  private readonly baseUrl = `${environment.apiUrl}/api`;
 
   constructor(private http: HttpClient) {}
 

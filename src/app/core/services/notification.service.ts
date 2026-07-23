@@ -6,7 +6,7 @@ import { Notification } from '../models/notification.model';
 
 @Injectable({ providedIn: 'root' })
 export class NotificationService {
-  private readonly baseUrl = `${environment.apiUrl}/notifications`;
+  private readonly baseUrl = `${environment.apiUrl}/api/notifications`;
 
   constructor(private http: HttpClient) {}
 

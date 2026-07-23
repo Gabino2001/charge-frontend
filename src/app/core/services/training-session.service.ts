@@ -6,7 +6,7 @@ import { SubmitSessionRpeRequest, TrainingSession } from '../models/training-ses
 
 @Injectable({ providedIn: 'root' })
 export class TrainingSessionService {
-  private readonly baseUrl = `${environment.apiUrl}`;
+  private readonly baseUrl = `${environment.apiUrl}/api`;
 
   constructor(private http: HttpClient) {}
 

@@ -6,7 +6,7 @@ import { ChangePasswordRequest } from '../models/account.model';
 
 @Injectable({ providedIn: 'root' })
 export class AccountService {
-  private readonly baseUrl = `${environment.apiUrl}/account`;
+  private readonly baseUrl = `${environment.apiUrl}/api/account`;
 
   constructor(private http: HttpClient) {}
 

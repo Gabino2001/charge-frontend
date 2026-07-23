@@ -6,7 +6,7 @@ import { RpeResponse, RpeStatus, SubmitRpeRequest } from '../models/rpe.model';
 
 @Injectable({ providedIn: 'root' })
 export class RpeService {
-  private readonly baseUrl = `${environment.apiUrl}`;
+  private readonly baseUrl = `${environment.apiUrl}/api`;
 
   constructor(private http: HttpClient) {}
 

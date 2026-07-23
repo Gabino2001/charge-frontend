@@ -6,7 +6,7 @@ import { SubmitWellnessRequest, WellnessResponse, WellnessStatus } from '../mode
 
 @Injectable({ providedIn: 'root' })
 export class WellnessService {
-  private readonly baseUrl = `${environment.apiUrl}`;
+private readonly baseUrl = `${environment.apiUrl}/api`;
 
   constructor(private http: HttpClient) {}
 

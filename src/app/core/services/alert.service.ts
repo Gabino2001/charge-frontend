@@ -6,7 +6,7 @@ import { PlayerAlert } from '../models/alert.model';
 
 @Injectable({ providedIn: 'root' })
 export class AlertService {
-  private readonly baseUrl = `${environment.apiUrl}/players`;
+  private readonly baseUrl = `${environment.apiUrl}/api/players`;
 
   constructor(private http: HttpClient) {}
 

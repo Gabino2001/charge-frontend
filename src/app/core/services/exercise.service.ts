@@ -6,7 +6,7 @@ import { CreateExerciseRequest, Exercise, SubmitExerciseRpeRequest, UpdateExerci
 
 @Injectable({ providedIn: 'root' })
 export class ExerciseService {
-  private readonly baseUrl = `${environment.apiUrl}`;
+  private readonly baseUrl = `${environment.apiUrl}/api`;
 
   constructor(private http: HttpClient) {}
 

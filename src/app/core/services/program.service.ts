@@ -11,7 +11,7 @@ import {
 
 @Injectable({ providedIn: 'root' })
 export class ProgramService {
-  private readonly baseUrl = `${environment.apiUrl}/programs`;
+  private readonly baseUrl = `${environment.apiUrl}/api/programs`;
 
   constructor(private http: HttpClient) {}
 

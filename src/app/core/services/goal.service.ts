@@ -6,7 +6,7 @@ import { CreateGoalRequest, Goal } from '../models/goal.model';
 
 @Injectable({ providedIn: 'root' })
 export class GoalService {
-  private readonly baseUrl = `${environment.apiUrl}`;
+  private readonly baseUrl = `${environment.apiUrl}/api`;
 
   constructor(private http: HttpClient) {}
 
